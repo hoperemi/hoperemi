@@ -15,7 +15,7 @@ size-adjust: 109%;
 .divider {fill: #c98aa3;}
 text, tspan {white-space: pre;}
 </style>
-<rect width="985px" height="530px" fill="#24171d" rx="15" />
+<rect width="985px" height="530px" fill="#131418" rx="15" />
 <text x="15" y="30" fill="#ffd6e6" class="ascii">
 <tspan x="15" y="200">⠰⠎⠉⢶⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢰⠊⠙⡆</tspan>
 <tspan x="15" y="220">⢸⠀⠒⢌⠣⢤⡀⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⡀⣠⠾⠁⠞⠀⡏</tspan>
